@@ -1,4 +1,4 @@
-To edit this page, please sign in to GitHub.
+To edit this page, please sign in to your GitHub account.
 
 This page contains a list of potential topics for upcoming Carpentries Brown Bag talks. We recommend that topics relate  to and extend upon material taught in Software and Data Carpentry workshops and be broadly applicable across a variety of knowledge domains.
 
