@@ -1,0 +1,13 @@
+To edit this page, please sign in to GitHub.
+
+This page contains a list of potential topics for upcoming Carpentries Brown Bag talks. We recommend that topics relate  to and extend upon material taught in Software and Data Carpentry workshops and be broadly applicable across a variety of knowledge domains.
+
+Feel free to claim one of these for yourself, or feel free to add topics you would be interested in learning more about!
+
+## Topics
+
+- OpenRefine: Filtering data with regular expressions
+- OpenRefine: Editing data with GREL expressions
+- Python: Retrieving data from APIs/webservices with Requests
+- R: Creating reports with rmarkdown and knitr
+- GitHub: Markdown, Wikis, Gists, and Pages
