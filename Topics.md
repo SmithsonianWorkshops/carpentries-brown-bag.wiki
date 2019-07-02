@@ -11,3 +11,5 @@ Feel free to claim one of these for yourself, or feel free to add topics you wou
 - R: Creating reports with rmarkdown and knitr
 - GitHub: Markdown, Wikis, Gists, and Pages
 - R: Creating a basic web app with RStudio Shiny
+- Excel: Useful functions, tables, PivotTables
+- Excel: Custom keyboard shortcuts and functions with Excel VBA
