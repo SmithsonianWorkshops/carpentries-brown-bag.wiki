@@ -4,20 +4,20 @@ To edit this page, please sign in to your GitHub account.
 
 If you would like to present an informal ~10 minute talk on a Software or Data Carpentry-related topic, please add your name and your topic. Slides or documentation are recommended so folks can go back and reference your materials!
 
-| Month | Date | Presenter | Topic |
-| --- | --- | --- | --- |
-| July 2019 | 2019-07-25 | Amanda Devine | R: Creating a basic web app with RStudio Shiny |
-| August 2019 | 2019-08-22 | *open* | *open* |
-| September 2019 | 2019-09-26 | *open* | *open* |
-| October 2019 | 2019-10-24 | *open* | *open* |   
-| November 2019 | 2019-11-21\* | *open* | *open* |
-| December 2019 | 2019-12-12\* | *open* | *open* |
-| January 2020 | 2020-01-23 | *open* | *open* |
-| February 2020 | 2020-02-27 | *open* | *open* |
-| March 2020 | 2020-03-26 | *open* | *open* |
-| April 2020 | 2020-04-23 | *open* | *open* |
-| May 2020 | 2020-05-28 | *open* | *open* |
-| June 2020 | 2020-06-25 | *open* | *open* |
+| Month | Date | Location | Presenter | Topic |
+| --- | --- | --- | --- | --- |
+| Jul 2019 | 2019-07-25 | *TBD* | Amanda Devine | R: Creating a basic web app with RStudio Shiny |
+| Aug 2019 | 2019-08-22 | *TBD* | *open* | *open* |
+| Sep 2019 | 2019-09-26 | *TBD* | *open* | *open* |
+| Oct 2019 | 2019-10-24 | *TBD* | *open* | *open* |   
+| Nov 2019 | 2019-11-21\* | *TBD* | *open* | *open* |
+| Dec 2019 | 2019-12-12\* | *TBD* | *open* | *open* |
+| Jan 2020 | 2020-01-23 | *TBD* | *open* | *open* |
+| Feb 2020 | 2020-02-27 | *TBD* | *open* | *open* |
+| Mar 2020 | 2020-03-26 | *TBD* | *open* | *open* |
+| Apr 2020 | 2020-04-23 | *TBD* | *open* | *open* |
+| May 2020 | 2020-05-28 | *TBD* | *open* | *open* |
+| Jun 2020 | 2020-06-25 | *TBD* | *open* | *open* |
 
 \*: Meeting is on the second or third Thursday of the month
 
