@@ -8,6 +8,6 @@ Feel free to claim one of these for yourself, or feel free to add topics you wou
 
 - OpenRefine: Filtering data with regular expressions
 - OpenRefine: Editing data with GREL expressions
-- Python: Retrieving data from APIs/webservices with Requests
 - R: Creating reports with rmarkdown and knitr
 - GitHub: Markdown, Wikis, Gists, and Pages
+- R: Creating a basic web app with RStudio Shiny
