@@ -7,7 +7,7 @@ If you would like to present an informal ~10 minute talk on a Software or Data C
 | Month | Date | Location | Presenter | Topic |
 | --- | --- | --- | --- | --- |
 | Jul 2019 | 2019-07-25 | Freer Gallery Conference Room | Amanda Devine | Python: Retrieving data from APIs/webservices with Requests |
-| Aug 2019 | 2019-08-22 | Freer Gallery Conference Room | *open* | *open* |
+| Aug 2019 | 2019-08-22 | Freer Gallery Conference Room | Luis Villanueva | Getting data from EDAN using R and Python |
 | Sep 2019 | 2019-09-26 | *TBD* | *open* | *open* |
 | Oct 2019 | 2019-10-24 | *TBD* | *open* | *open* |   
 | Nov 2019 | 2019-11-21\* | *TBD* | *open* | *open* |
