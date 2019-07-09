@@ -1,11 +1,9 @@
 To edit this page, please sign in to your GitHub account.
 
-Brown Bag Locations
--------------------
-
 This page contains directions to the various Carpentries Brown Bag locations.
 
-### Freer Gallery Conference Room
+Freer Gallery Conference Room
+------------------------------
 
 The Freer conference room is located on the “upper ground” level of the Freer.  
 
