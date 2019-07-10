@@ -7,3 +7,5 @@ For presentation materials and general information, please refer to the main Car
 [Upcoming and previous Brown Bags schedule](https://github.com/SmithsonianWorkshops/carpentries-brown-bag/wiki/Schedule)
 
 [List of potential Brown Bag topics](https://github.com/SmithsonianWorkshops/carpentries-brown-bag/wiki/Topics)
+
+[Directions to Brown Bag locations](https://github.com/SmithsonianWorkshops/carpentries-brown-bag/wiki/Brown-Bag-Locations)
