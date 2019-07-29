@@ -6,7 +6,6 @@ If you would like to present an informal ~10 minute talk on a Software or Data C
 
 | Month | Date | Location | Presenter | Topic |
 | --- | --- | --- | --- | --- |
-| Jul 2019 | 2019-07-25 | Freer Gallery Conference Room | Amanda Devine | Python: Retrieving data from APIs/webservices with Requests |
 | Aug 2019 | 2019-08-22 | Freer Gallery Conference Room | *open* | *open* |
 | Sep 2019 | 2019-09-26 | NMNH 430 | Luis Villanueva | Getting data from EDAN using R and Python |
 | Oct 2019 | 2019-10-24 | NMNH 430 | *open* | *open* |   
@@ -23,6 +22,6 @@ If you would like to present an informal ~10 minute talk on a Software or Data C
 
 ## Previous Brown Bags
 
-| Month | Date | Presenter | Topic | Links to Materials |
+| Month | Date | Presenter | Topic |
 | --- | --- | --- | --- | --- |
-| *na* | *na* | *na* | *na* | *na* |
+| Jul 2019 | 2019-07-25 | Freer Gallery Conference Room | Amanda Devine | Python: Retrieving data from APIs/webservices with Requests |
