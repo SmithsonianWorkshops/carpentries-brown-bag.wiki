@@ -14,3 +14,4 @@ Feel free to claim one of these for yourself, or feel free to add topics you wou
 - Excel: Useful functions, tables, PivotTables
 - Excel: Custom keyboard shortcuts and functions with Excel VBA
 - Python: Web scraping (BeautifulSoup, Requests-HTML)
+- Writing Python scripts to run from the Command Line/Terminal
