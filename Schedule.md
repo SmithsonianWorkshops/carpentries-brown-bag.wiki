@@ -22,6 +22,6 @@ If you would like to present an informal ~10 minute talk on a Software or Data C
 
 ## Previous Brown Bags
 
-| Month | Date | Presenter | Topic |
+| Month | Date | Location | Presenter | Topic |
 | --- | --- | --- | --- | --- |
 | Jul 2019 | 2019-07-25 | Freer Gallery Conference Room | Amanda Devine | Python: Retrieving data from APIs/webservices with Requests |
