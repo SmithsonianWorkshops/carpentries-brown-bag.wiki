@@ -9,7 +9,7 @@ If you would like to present an informal ~10 minute talk on a Software or Data C
 | Aug 2019 | 2019-08-22 | Freer Gallery Conference Room | *open* | *open* |
 | Sep 2019 | 2019-09-26 | NMNH 430 | Luis Villanueva | Getting data from EDAN using R and Python |
 | Oct 2019 | 2019-10-24 | NMNH 430 | *open* | *open* |   
-| Nov 2019 | 2019-11-21\* | *TBD* | *open* | *open* |
+| Nov 2019 | 2019-11-21\* | *TBD* | Mike Trizna | Using GitHub/MyBinder to share Jupyter notebooks |
 | Dec 2019 | 2019-12-12\* | *TBD* | *open* | *open* |
 | Jan 2020 | 2020-01-23 | *TBD* | *open* | *open* |
 | Feb 2020 | 2020-02-27 | *TBD* | *open* | *open* |
