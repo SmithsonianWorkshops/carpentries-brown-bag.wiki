@@ -6,7 +6,7 @@ If you would like to present an informal ~10 minute talk on a Software or Data C
 
 | Month | Date | Location | Presenter | Topic |
 | --- | --- | --- | --- | --- |
-| Aug 2019 | 2019-08-22 | Freer Gallery Conference Room | *open* | *open* |
+| Aug 2019 | 2019-08-22 | Freer Gallery Conference Room | Holly Little | Python scripting in OpenRefine |
 | Sep 2019 | 2019-09-26 | NMNH 430 | Luis Villanueva | Getting data from EDAN using R and Python |
 | Oct 2019 | 2019-10-24 | NMNH 430 | *open* | *open* |   
 | Nov 2019 | 2019-11-21\* | *TBD* | Mike Trizna | Using GitHub/MyBinder to share Jupyter notebooks |
