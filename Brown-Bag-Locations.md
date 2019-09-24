@@ -16,18 +16,22 @@ National Museum of Natural History, Conference Room 430
 
 Conference Room 430 is on the third floor of the museum, in the Director's Hall. 
 
-From the North entrance (Constitution Ave):
+**From the North entrance (Constitution Ave)**:
 
-The Staff entrance is through the middle set of doors. Once past security, walk straight towards the Information Desk. There are escalators on either side of the desk; take these up to the Ocean Hall. Continue straight to exit the Ocean Hall into the Rotunda.
+Enter via the middle set of doors (the Staff Entrance) onto the Ground Floor of the museum. Once past security, walk straight towards the Information Desk. There are escalators on either side of the desk; take these up to the Ocean Hall on the First Floor. Continue straight to exit the Ocean Hall, and proceed into the middle of the Rotunda (next to the elephant).
 
-As you face the doors to exit the Museum onto the Mall, you will see sets of elevators to the left and to the right of the doors. (The left elevators are marked "South" - don't take these ones.) Go to the right set of elevators and find the one marked "Exhibit & Staff floors elevator to your right". Wait to take this right elevator. Once inside, show the attendant your badge and request to go up to the Third Floor. 
+Then follow the directions *Rotunda to Conference Room* below.
 
-Once you exit the elevator, turn left. You will see a set of double doors immediately to your left, indicated with a sign "Director's Office 421". Proceed through these doors. 
+**From the South entrance (National Mall):**
+
+Enter via the middle set of doors (the Staff Entrance) onto the First Floor of the museum. Once past security, you will be in the Rotunda. Proceed to the middle of the Rotunda (next to the elephant), then turn around so that you are facing the doors you just entered through.
+
+**Rotunda to Conference Room**:
+
+From the middle of the Rotunda (next to the elephant), orient yourself so you are facing the doors to exit the museum. 
+
+You should see two sets of elevators to the left and to the right of the doors, through square stone archways. The left set of elevators are marked "South"; **don't** take these ones. Instead, proceed to the right set of elevators, indicated with the small sign "Exhibit & Staff floors elevator to your right." Hit the Up button and wait until the right elevator arrives; this is the only one that goes up to the correct floor. Once the elevator arrives, show the attendant your badge and request to go up to the Third Floor. 
+
+Exit the elevator, then turn left. You will see a set of double doors immediately to your left, indicated with a sign "Director's Office 421." Proceed through these doors. 
 
 Conference Room 430 is the first door on the left in the hall. 
-
-From the South entrance (National Mall):
-
-The Staff entrance is through the middle set of doors. Once past security, you will be in the Rotunda.
-
-As you face the Elephant, turn sharply left and head through the stone archway. You will see a set of two elevators. The elevator on the right is indicated by the sign "Exhibit & staff floors elevator to your right". Push the up button to summon this elevator (the elevator on the left does not access staff floors). Once the elevator arrives, show your badge to the attendant and request to go to the third floor. 
