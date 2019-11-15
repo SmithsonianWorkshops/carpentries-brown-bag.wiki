@@ -14,7 +14,7 @@ If you would like to present an informal ~10 minute talk on a Software or Data C
 | May 2020 | 2020-05-28 | *TBD* | *open* | *open* |
 | Jun 2020 | 2020-06-25 | *TBD* | *open* | *open* |
 
-\*: Meeting is on the second or third Thursday of the month
+\*: Meeting is on an alternative Thursday of the month
 
 ## Previous Brown Bags
 
