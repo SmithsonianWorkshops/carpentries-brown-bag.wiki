@@ -6,7 +6,7 @@ If you would like to present an informal ~10 minute talk on a Software or Data C
 
 | Month | Date | Location | Presenter | Topic |
 | --- | --- | --- | --- | --- |
-| Feb 2020 | 2020-02-27 | NMNH 430 | Vanessa Gonzalez | Data visualization in Circa |
+| Feb 2020 | 2020-02-27 | NMNH 430 | Vanessa Gonzalez | Visualizations of principal component analyses in Python  |
 | Mar 2020 | 2020-03-26 | *TBD* | *open* | *open* |
 | Apr 2020 | 2020-04-23 | *TBD* | *open* | *open* |
 | May 2020 | 2020-05-28 | *TBD* | *open* | *open* |
