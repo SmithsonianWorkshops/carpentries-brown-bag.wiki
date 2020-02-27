@@ -6,8 +6,7 @@ If you would like to present an informal ~10 minute talk on a Software or Data C
 
 | Month | Date | Location | Presenter | Topic |
 | --- | --- | --- | --- | --- |
-| Feb 2020 | 2020-02-27 | NMNH 430 | Vanessa Gonzalez | Visualizations of principal component analyses in Python  |
-| Mar 2020 | 2020-03-26 | *TBD* | *open* | *open* |
+| Mar 2020 | 2020-03-26 | NMNH 430 | Matt Kweskin | Creating and running R scripts from the command line |
 | Apr 2020 | 2020-04-23 | *TBD* | *open* | *open* |
 | May 2020 | 2020-05-28 | *TBD* | *open* | *open* |
 | Jun 2020 | 2020-06-25 | *TBD* | *open* | *open* |
@@ -25,3 +24,4 @@ Presentation materials are available in the [Carpentries Brown Bag GitHub Reposi
 | Sep 2019 | 2019-09-26 | NMNH 430 | Luis Villanueva | Getting data from EDAN using R and Python |
 | Nov/Dec 2019 | 2019-12-05\* | NMNH 430 | Amanda Devine | Demo: Creating and deploying a basic web application in R with Shiny |
 | Jan 2020 | 2020-01-23 | NMNH 430 | Mike Trizna | Using GitHub/MyBinder to share Jupyter notebooks (R and Python) |
+| Feb 2020 | 2020-02-27 | NMNH 430 | Vanessa Gonzalez | Visualizations of principal component analyses in Python  |
