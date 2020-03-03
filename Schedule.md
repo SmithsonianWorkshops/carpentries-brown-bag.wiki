@@ -6,7 +6,7 @@ If you would like to present an informal ~10 minute talk on a Software or Data C
 
 | Month | Date | Location | Presenter | Topic |
 | --- | --- | --- | --- | --- |
-| Mar 2020 | 2020-03-26 | NMNH 430 | Matt Kweskin | Creating and running R scripts from the command line |
+| Mar 2020 | 2020-03-26 | NMNH 418 | Matt Kweskin | Creating and running R scripts from the command line |
 | Apr 2020 | 2020-04-23 | *TBD* | *open* | *open* |
 | May 2020 | 2020-05-28 | *TBD* | *open* | *open* |
 | Jun 2020 | 2020-06-25 | *TBD* | *open* | *open* |
