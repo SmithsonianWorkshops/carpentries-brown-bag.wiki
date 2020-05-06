@@ -6,7 +6,6 @@ If you would like to present an informal ~10 minute talk on a Software or Data C
 
 | Month | Date | Location | Presenter | Topic |
 | --- | --- | --- | --- | --- |
-
 | May 2020 | 2020-05-27 | *TBD* | *open* | *open* |
 | Jun 2020 | 2020-06-25 | *TBD* | *open* | *open* |
 
