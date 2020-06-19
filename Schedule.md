@@ -6,8 +6,7 @@ If you would like to present an informal ~10 minute talk on a Software or Data C
 
 | Month | Date | Location | Presenter | Topic |
 | --- | --- | --- | --- | --- |
-| May 2020 | 2020-05-27 | *TBD* | *open* | *open* |
-| Jun 2020 | 2020-06-25 | *TBD* | *open* | *open* |
+| Jun 2020 | 2020-06-24* | Zoom | n/a | Data Visualization Show and Tell |
 
 \*: Meeting is on a day other than the fourth Thursday of the month
 
