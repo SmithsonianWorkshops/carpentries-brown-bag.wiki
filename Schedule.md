@@ -6,10 +6,15 @@ If you would like to present an informal ~10 minute talk on a Software or Data C
 
 | Month | Date | Location | Presenter | Topic |
 | --- | --- | --- | --- | --- |
-| Jun 2020 | 2020-06-24* | Zoom | n/a | Data Visualization Show and Tell |
+| Jul 2020 | 2020-07-22 | Zoom | n/a | [Tidy Tuesday: Volcano Eruptions](https://github.com/rfordatascience/tidytuesday/tree/master/data/2020/2020-05-12) |
+| Aug 2020 | 2020-08-26 | Zoom | TBD | TBD |
+| Sep 2020 | 2020-09-23 | Zoom | TBD | TBD |
+| Oct 2020 | 2020-10-28 | Zoom | TBD | TBD |
+| Nov 2020 | 2020-11-18* | Zoom | TBD | TBD |
+| Dec 2020 | 2020-12-16* | Zoom | TBD | TBD |
 
-\*: Meeting is on a day other than the fourth Thursday of the month
-
+\* = Brown Bag does **not** occur on the fourth Wednesday of the month
+ 
 ## Previous Brown Bags
 
 Presentation materials are available in the [Carpentries Brown Bag GitHub Repository](https://github.com/SmithsonianWorkshops/carpentries-brown-bag).
@@ -24,3 +29,4 @@ Presentation materials are available in the [Carpentries Brown Bag GitHub Reposi
 | Feb 2020 | 2020-02-27 | NMNH 430 | Vanessa Gonzalez | Visualizations of principal component analyses in Python  |
 | Mar 2020 | 2020-03-25 | Online | Matt Kweskin | Creating and running R scripts from the command line |
 | Apr 2020 | 2020-04-29 | Online | Amanda Devine | Making simple maps in R with ggplot and sf |
+| Jun 2020 | 2020-06-24 | Zoom | n/a | Data Visualization Show and Tell |
