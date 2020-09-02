@@ -7,8 +7,8 @@ If you would like to present an informal ~10 minute talk on a Software or Data C
 | Month | Date | Location | Presenter | Topic |
 | --- | --- | --- | --- | --- |
 | Aug 2020 | 2020-08-26 | Zoom | n/a | [Tidy Tuesday: Palmer Penguins](https://github.com/rfordatascience/tidytuesday/blob/master/data/2020/2020-07-28/readme.md) |
-| Sep 2020 | 2020-09-23 | Zoom | TBD | TBD |
-| Oct 2020 | 2020-10-28 | Zoom | TBD | TBD |
+| Sep 2020 | 2020-09-30* | Zoom | Rayvn Manuel | TBD |
+| Oct 2020 | 2020-10-28 | Zoom | Jennifer Giaccai | TBD |
 | Nov 2020 | 2020-11-18* | Zoom | TBD | TBD |
 | Dec 2020 | 2020-12-16* | Zoom | TBD | TBD |
 
