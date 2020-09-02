@@ -6,7 +6,7 @@ If you would like to present an informal ~10 minute talk on a Software or Data C
 
 | Month | Date | Location | Presenter | Topic |
 | --- | --- | --- | --- | --- |
-| Sep 2020 | 2020-09-30* | Zoom | Rayvn Manuel | TBD |
+| Sep 2020 | 2020-09-30* | Zoom | Rayvn Manuel | Taming of the Unstructured Data |
 | Oct 2020 | 2020-10-28 | Zoom | Jennifer Giaccai | TBD |
 | Nov 2020 | 2020-11-18* | Zoom | TBD | TBD |
 | Dec 2020 | 2020-12-16* | Zoom | TBD | TBD |
