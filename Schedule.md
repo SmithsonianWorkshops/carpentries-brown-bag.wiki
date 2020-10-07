@@ -6,8 +6,7 @@ If you would like to present an informal ~10 minute talk on a Software or Data C
 
 | Month | Date | Location | Presenter | Topic |
 | --- | --- | --- | --- | --- |
-| Sep 2020 | 2020-09-30* | Zoom | Rayvn Manuel | Taming of the Unstructured Data |
-| Oct 2020 | 2020-10-28 | Zoom | Jennifer Giaccai | TBD |
+| Oct 2020 | 2020-10-28 | Zoom | Jennifer Giaccai | Explorations on Principal Component Analysis |
 | Nov 2020 | 2020-11-18* | Zoom | TBD | TBD |
 | Dec 2020 | 2020-12-16* | Zoom | TBD | TBD |
 
@@ -30,3 +29,4 @@ Presentation materials are available in the [Carpentries Brown Bag GitHub Reposi
 | Jun 2020 | 2020-06-24 | Zoom | n/a | Data Visualization Show and Tell |
 | Jul 2020 | 2020-07-22 | Zoom | n/a | [Tidy Tuesday: Volcano Eruptions](https://github.com/rfordatascience/tidytuesday/tree/master/data/2020/2020-05-12) |
 | Aug 2020 | 2020-08-26 | Zoom | n/a | [Tidy Tuesday: Palmer Penguins](https://github.com/rfordatascience/tidytuesday/blob/master/data/2020/2020-07-28/readme.md) |
+| Sep 2020 | 2020-09-30* | Zoom | Rayvn Manuel | Taming of the Unstructured Data |
