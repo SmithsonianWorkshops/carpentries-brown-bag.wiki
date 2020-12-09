@@ -2,15 +2,24 @@ To edit this page, please sign in to your GitHub account.
 
 ## Upcoming Brown Bag Talks
 
-If you would like to present an informal ~10 minute talk on a Software or Data Carpentry-related topic, please add your name and your topic. Slides or documentation are recommended so folks can go back and reference your materials!
+If you would like to present an informal talk on a Software or Data Carpentry-related topic, please add your name and your topic. Slides or documentation are recommended so folks can go back and reference your materials!
 
 | Month | Date | Location | Presenter | Topic |
 | --- | --- | --- | --- | --- |
-| Oct 2020 | 2020-10-28 | Zoom | Jennifer Giaccai | Explorations on Principal Component Analysis |
-| Nov 2020 | 2020-11-18* | Zoom | TBD | TBD |
-| Dec 2020 | 2020-12-16* | Zoom | TBD | TBD |
+| Jan 2021 | 2021-01-27 | Zoom | Amanda Devine | Cleaning Data is (Not!) For the Birds |
+| Feb 2021 | 2021-02-24 | Zoom | TBD | TBD |
+| Mar 2021 | 2021-03-24 | Zoom | TBD | TBD |
+| Apr 2021 | 2021-04-21 | Zoom | TBD | TBD |
+| May 2021 | 2021-05-26 | Zoom | TBD | TBD |
+| Jun 2021 | 2021-06-23 | Zoom | TBD | TBD |
+| Jul 2021 | 2021-07-28 | Zoom | TBD | TBD |
+| Aug 2021 | 2021-08-25 | Zoom | TBD | TBD |
+| Sep 2021 | 2021-09-22 | Zoom | TBD | TBD |
+| Oct 2021 | 2021-10-27 | Zoom | TBD | TBD |
+| Nov 2021 | 2021-11-17* | Zoom | TBD | TBD |
+| Dec 2021 | 2021-12-15* | Zoom | TBD | TBD |
 
-\* = Brown Bag does **not** occur on the fourth Wednesday of the month
+\* = Brown Bag is occurring on the third Wednesday of the month.
  
 ## Previous Brown Bags
 
@@ -30,3 +39,4 @@ Presentation materials are available in the [Carpentries Brown Bag GitHub Reposi
 | Jul 2020 | 2020-07-22 | Zoom | n/a | [Tidy Tuesday: Volcano Eruptions](https://github.com/rfordatascience/tidytuesday/tree/master/data/2020/2020-05-12) |
 | Aug 2020 | 2020-08-26 | Zoom | n/a | [Tidy Tuesday: Palmer Penguins](https://github.com/rfordatascience/tidytuesday/blob/master/data/2020/2020-07-28/readme.md) |
 | Sep 2020 | 2020-09-30* | Zoom | Rayvn Manuel | Taming of the Unstructured Data |
+| Oct 2020 | 2020-10-28 | Zoom | Jennifer Giaccai | Explorations on Principal Component Analysis |
