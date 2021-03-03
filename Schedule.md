@@ -8,7 +8,7 @@ If you would like to present an informal talk on a Software or Data Carpentry-re
 | --- | --- | --- | --- | --- |
 | Jan 2021 | 2021-01-27 | Zoom | Amanda Devine | Cleaning Data is (Not!) For the Birds |
 | Feb 2021 | 2021-02-24 | Zoom | TBD | TBD |
-| Mar 2021 | 2021-03-24 | Zoom | TBD | TBD |
+| Mar 2021 | 2021-03-24 | Zoom | Matt Kweskin | Excel -> Outlook calendar events using tidyverse |
 | Apr 2021 | 2021-04-21 | Zoom | TBD | TBD |
 | May 2021 | 2021-05-26 | Zoom | TBD | TBD |
 | Jun 2021 | 2021-06-23 | Zoom | TBD | TBD |
