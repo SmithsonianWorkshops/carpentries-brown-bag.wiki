@@ -6,7 +6,7 @@ If you would like to present an informal talk on a Software or Data Carpentry-re
 
 | Month | Date | Location | Presenter | Topic |
 | --- | --- | --- | --- | --- |
-| Mar 2021 | 2021-03-24 | Zoom | Paula Pappalardo  | TBD |
+| Mar 2021 | 2021-03-24 | Zoom | Paula Pappalardo  | R + rmarkdown: from notes and code to a polished publication |
 | Apr 2021 | 2021-04-21 | Zoom | Matt Kweskin | Excel -> Outlook calendar events using tidyverse |
 | May 2021 | 2021-05-26 | Zoom | TBD | TBD |
 | Jun 2021 | 2021-06-23 | Zoom | TBD | TBD |
