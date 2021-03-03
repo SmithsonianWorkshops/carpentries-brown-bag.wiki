@@ -6,10 +6,8 @@ If you would like to present an informal talk on a Software or Data Carpentry-re
 
 | Month | Date | Location | Presenter | Topic |
 | --- | --- | --- | --- | --- |
-| Jan 2021 | 2021-01-27 | Zoom | Amanda Devine | Cleaning Data is (Not!) For the Birds |
-| Feb 2021 | 2021-02-24 | Zoom | TBD | TBD |
-| Mar 2021 | 2021-03-24 | Zoom | Matt Kweskin | Excel -> Outlook calendar events using tidyverse |
-| Apr 2021 | 2021-04-21 | Zoom | TBD | TBD |
+| Mar 2021 | 2021-03-24 | Zoom | Paula Pappalardo  | TBD |
+| Apr 2021 | 2021-04-21 | Zoom | Matt Kweskin | Excel -> Outlook calendar events using tidyverse |
 | May 2021 | 2021-05-26 | Zoom | TBD | TBD |
 | Jun 2021 | 2021-06-23 | Zoom | TBD | TBD |
 | Jul 2021 | 2021-07-28 | Zoom | TBD | TBD |
@@ -40,3 +38,5 @@ Presentation materials are available in the [Carpentries Brown Bag GitHub Reposi
 | Aug 2020 | 2020-08-26 | Zoom | n/a | [Tidy Tuesday: Palmer Penguins](https://github.com/rfordatascience/tidytuesday/blob/master/data/2020/2020-07-28/readme.md) |
 | Sep 2020 | 2020-09-30* | Zoom | Rayvn Manuel | Taming of the Unstructured Data |
 | Oct 2020 | 2020-10-28 | Zoom | Jennifer Giaccai | Explorations on Principal Component Analysis |
+| Jan 2021 | 2021-01-27 | Zoom | Amanda Devine | Cleaning Data is (Not!) For the Birds |
+| Feb 2021 | 2021-02-24 | Zoom | Rodolfo Montez | Photons from the Universe: Visualization of Astronomical Data with Python  |
