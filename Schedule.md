@@ -7,7 +7,7 @@ If you would like to present an informal talk on a Software or Data Carpentry-re
 | Month | Date | Location | Presenter | Topic |
 | --- | --- | --- | --- | --- |
 | Apr 2021 | 2021-04-21 | Zoom | Matt Kweskin | Excel -> Outlook calendar events using tidyverse |
-| May 2021 | 2021-05-26 | Zoom | Mike Trizna | Streamlit: A Python framework for "data apps" |
+| May 2021 | 2021-05-26, **12pm-1pm** | Zoom | Mike Trizna | Streamlit: A Python framework for "data apps" |
 | Jun 2021 | 2021-06-23 | Zoom | TBD | TBD |
 | Jul 2021 | 2021-07-28 | Zoom | TBD | TBD |
 | Aug 2021 | 2021-08-25 | Zoom | TBD | TBD |
