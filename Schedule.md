@@ -8,7 +8,7 @@ If you would like to present an informal talk on a Software or Data Carpentry-re
 | --- | --- | --- | --- | --- |
 | May 2021 | 2021-05-26, **12pm-1pm** | Zoom | Mike Trizna | Streamlit: A Python framework for "data apps" |
 | Jun 2021 | 2021-06-23 | Zoom | TBD | TBD |
-| Jul 2021 | 2021-07-28 | Zoom | TBD | TBD |
+| Jul 2021 | 2021-07-28 | Zoom | Amanda Devine | Working with SQLite databases on the command line |
 | Aug 2021 | 2021-08-25 | Zoom | TBD | TBD |
 | Sep 2021 | 2021-09-22 | Zoom | TBD | TBD |
 | Oct 2021 | 2021-10-27 | Zoom | TBD | TBD |
