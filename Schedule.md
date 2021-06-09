@@ -6,7 +6,7 @@ If you would like to present an informal talk on a Software or Data Carpentry-re
 
 | Month | Date | Location | Presenter | Topic |
 | --- | --- | --- | --- | --- |
-| Jun 2021 | 2021-06-23 | Zoom | TBD | TBD |
+| Jun 2021 | 2021-06-23 | Zoom | N/A | Data Visualization Show and Tell |
 | Jul 2021 | 2021-07-28 | Zoom | Amanda Devine | Working with SQLite databases on the command line |
 | Aug 2021 | 2021-08-25 | Zoom | TBD | TBD |
 | Sep 2021 | 2021-09-22 | Zoom | TBD | TBD |
