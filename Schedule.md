@@ -6,8 +6,7 @@ If you would like to present an informal talk on a Software or Data Carpentry-re
 
 | Month | Date | Location | Presenter | Topic |
 | --- | --- | --- | --- | --- |
-| Jul 2021 | 2021-07-28 | Zoom | Carpentries Instructor Team | Overview of SI Carpentries Instructor Training |
-| Aug 2021 | 2021-08-25 | Zoom | TBD | TBD |
+| Jul/Aug 2021 | 2021-08-04, 2pm EDT | Zoom | Mike Trizna | Overview of SI Carpentries Instructor Training |
 | Sep 2021 | 2021-09-22 | Zoom | TBD | TBD |
 | Oct 2021 | 2021-10-27 | Zoom | TBD | TBD |
 | Nov 2021 | 2021-11-17* | Zoom | TBD | TBD |
