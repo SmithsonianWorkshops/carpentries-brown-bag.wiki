@@ -6,8 +6,7 @@ If you would like to present an informal talk on a Software or Data Carpentry-re
 
 | Month | Date | Location | Presenter | Topic |
 | --- | --- | --- | --- | --- |
-| Jul/Aug 2021 | 2021-08-04, 2pm EDT | Zoom | Mike Trizna | Overview of SI Carpentries Instructor Training |
-| Sep 2021 | 2021-09-22 | Zoom | TBD | TBD | Jen Hammock | More OpenRefine: data reconciliation |
+| Sep 2021 | 2021-09-22 | Zoom | Jen Hammock | More OpenRefine: data reconciliation  |
 | Oct 2021 | 2021-10-27 | Zoom | TBD | TBD |
 | Nov 2021 | 2021-11-17* | Zoom | TBD | TBD |
 | Dec 2021 | 2021-12-15* | Zoom | TBD | TBD |
@@ -39,3 +38,4 @@ Presentation materials are available in the [Carpentries Brown Bag GitHub Reposi
 | Apr 2021 | 2021-04-21 | Zoom | Matt Kweskin | Excel -> Outlook calendar events using tidyverse |
 | May 2021 | 2021-05-26 | Zoom | Mike Trizna | [Streamlit: A Python framework for "data apps"](https://github.com/MikeTrizna/streamlit_demo) |
 | Jun 2021 | 2021-06-23 | Zoom | N/A | Data Visualization Show and Tell |
+| Jul/Aug 2021 | 2021-08-04, 2pm EDT | Zoom | Mike Trizna | Overview of SI Carpentries Instructor Training |
