@@ -6,7 +6,7 @@ If you would like to present an informal talk on a Software or Data Carpentry-re
 
 | Month | Date | Location | Presenter | Topic |
 | --- | --- | --- | --- | --- |
-| Oct 2021 | 2021-10-27 | Zoom | TBD | TBD |
+| Oct 2021 | 2021-10-27 | Zoom | N/A | Carpentries Office Hours |
 | Nov 2021 | 2021-11-17* | Zoom | TBD | TBD |
 | Dec 2021 | 2021-12-15* | Zoom | TBD | TBD |
 
