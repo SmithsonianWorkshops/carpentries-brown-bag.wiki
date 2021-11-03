@@ -9,8 +9,19 @@ If you would like to present an informal talk on a Software or Data Carpentry-re
 | Nov 2021 | 2021-11-17* | Zoom | TBD | TBD |
 | Dec 2021 | 2021-12-15* | Zoom | TBD | TBD |
 | Jan 2022 | 2022-01-26 | Zoom | Richard Naples | OpenRefine/Tableau/Bibliometrics |
+| Feb 2022 | 2022-02-23 | Zoom | TBD | TBD |
+| Mar 2022 | 2022-03-23 | Zoom | TBD | TBD |
+| Apr 2022 | 2022-04-27 | Zoom | TBD | TBD |
+| May 2022 | 2022-05-25 | Zoom | TBD | TBD |
+| Jun 2022 | 2022-06-22 | Zoom | TBD | TBD |
+| Jul 2022 | 2022-07-27 | Zoom | TBD | TBD |
+| Aug 2022 | 2022-08-24 | Zoom | TBD | TBD |
+| Sep 2022 | 2022-09-28 | Zoom | TBD | TBD |
+| Oct 2022 | 2022-10-26 | Zoom | TBD | TBD |
+| Nov 2022 | 2022-11-16\* | Zoom | TBD | TBD |
+| Dec 2022 | 2022-12-14\* | Zoom | TBD | TBD |
 
-\* = Brown Bag is occurring on the third Wednesday of the month.
+\* = Brown Bag is occurring on an alternate Wednesday of the month.
  
 ## Previous Brown Bags
 
