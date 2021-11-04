@@ -9,7 +9,7 @@ If you would like to present an informal talk on a Software or Data Carpentry-re
 | Nov 2021 | 2021-11-17* | Zoom | TBD | TBD |
 | Dec 2021 | 2021-12-15* | Zoom | TBD | TBD |
 | Jan 2022 | 2022-01-26 | Zoom | Richard Naples | OpenRefine/Tableau/Bibliometrics |
-| Feb 2022 | 2022-02-23 | Zoom | Adam Mansur| Python: Web scraping with requests and BeautifulSoup)|
+| Feb 2022 | 2022-02-23 | Zoom | Adam Mansur| Python: Web scraping with requests and BeautifulSoup |
 | Mar 2022 | 2022-03-23 | Zoom | Amanda Devine | Excel: Using tables and formulas for common data wrangling tasks |
 | Apr 2022 | 2022-04-27 | Zoom | TBD | TBD |
 | May 2022 | 2022-05-25 | Zoom | TBD | TBD |
