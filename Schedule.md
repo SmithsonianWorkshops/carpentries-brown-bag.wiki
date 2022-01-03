@@ -6,8 +6,6 @@ If you would like to present an informal talk on a Software or Data Carpentry-re
 
 | Month | Date | Location | Presenter | Topic |
 | --- | --- | --- | --- | --- |
-| Nov 2021 | 2021-11-17* | Zoom | Kelly Doyle | Wikimedia: Open source tools for bulk data uploads and analysis |
-| Dec 2021 | 2021-12-15* | Zoom | Andrew Lih | Wikimedia: Python tools for working with SI datasets |
 | Jan 2022 | 2022-01-26 | Zoom | Richard Naples | OpenRefine/Tableau/Bibliometrics |
 | Feb 2022 | 2022-02-23 | Zoom | Adam Mansur| Python: Web scraping with requests and BeautifulSoup |
 | Mar 2022 | 2022-03-23 | Zoom | Amanda Devine | Excel: Using tables and formulas for common data wrangling tasks |
@@ -51,3 +49,5 @@ Presentation materials are available in the [Carpentries Brown Bag GitHub Reposi
 | Jul/Aug 2021 | 2021-08-04, 2pm EDT | Zoom | Mike Trizna | Overview of SI Carpentries Instructor Training |
 | Sep 2021 | 2021-09-29 | Zoom | Jen Hammock | More OpenRefine: data reconciliation |
 | Oct 2021 | 2021-10-27 | Zoom | N/A | Carpentries Office Hours |
+| Nov 2021 | 2021-11-17* | Zoom | Kelly Doyle | Wikimedia: Open source tools for bulk data uploads and analysis |
+| Dec 2021 | 2021-12-15* | Zoom | Andrew Lih | Wikimedia: Python tools for working with SI datasets |
