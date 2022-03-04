@@ -8,7 +8,7 @@ If you would like to present an informal talk on a Software or Data Carpentry-re
 | --- | --- | --- | --- | --- |
 | Mar 2022 | 2022-03-23 | Zoom | Amanda Devine | Excel: Using tables and formulas for common data wrangling tasks |
 | Apr 2022 | 2022-04-27 | Zoom | TBD | TBD |
-| May 2022 | 2022-05-25 | Zoom | TBD | TBD |
+| May 2022 | 2022-05-25 | Zoom | John Pfeiffer | TBD |
 | Jun 2022 | 2022-06-22 | Zoom | TBD | TBD |
 | Jul 2022 | 2022-07-27 | Zoom | TBD | TBD |
 | Aug 2022 | 2022-08-24 | Zoom | TBD | TBD |
