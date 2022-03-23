@@ -6,7 +6,7 @@ If you would like to present an informal talk on a Software or Data Carpentry-re
 
 | Month | Date | Location | Presenter | Topic |
 | --- | --- | --- | --- | --- |
-| Mar 2022 | 2022-03-23 | Zoom | Amanda Devine | Excel: Using tables and formulas for common data wrangling tasks |
+| Mar 2022 | 2022-03-23 | Zoom | ~~Amanda Devine~~ | ~~Excel: Using tables and formulas for common data wrangling tasks~~ Cancelled :-( |
 | Apr 2022 | 2022-04-27 | Zoom | TBD | TBD |
 | May 2022 | 2022-05-25 | Zoom | John Pfeiffer | TBD |
 | Jun 2022 | 2022-06-22 | Zoom | Daniel Koenemann | Morphometrics analysis in R |
