@@ -7,7 +7,7 @@ If you would like to present an informal talk on a Software or Data Carpentry-re
 | Month | Date | Location | Presenter | Topic |
 | --- | --- | --- | --- | --- |
 | Mar 2022 | 2022-03-23 | Zoom | ~~Amanda Devine~~ | ~~Excel: Using tables and formulas for common data wrangling tasks~~ Cancelled :-( |
-| Apr 2022 | 2022-04-27 | Zoom | Mike Trizna | Building custom [BLAST](https://www.ncbi.nlm.nih.gov/books/NBK153387/) sequence databases with Python |
+| Apr 2022 | 2022-04-27 | Zoom | Mike Trizna | Building custom [BLAST](https://www.ncbi.nlm.nih.gov/books/NBK153387/) sequence databases with Python on [Hydra](https://researchcomputing.si.edu/high-performance-computing-cluster) |
 | May 2022 | 2022-05-25 | Zoom | John Pfeiffer | TBD |
 | Jun 2022 | 2022-06-22 | Zoom | Daniel Koenemann | Morphometrics analysis in R |
 | Jul 2022 | 2022-07-27 | Zoom | TBD | TBD |
