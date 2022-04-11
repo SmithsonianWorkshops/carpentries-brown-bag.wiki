@@ -2,7 +2,7 @@ To edit this page, please sign in to your GitHub account.
 
 ## Upcoming Brown Bag Talks
 
-If you would like to present an informal talk on a Software or Data Carpentry-related topic, please add your name and your topic. Slides or documentation are recommended so folks can go back and reference your materials!
+If you would like to present an informal talk on a Software or Data Carpentry-related topic, please add your name and your topic. Slides or documentation are recommended so folks can go back and reference your materials! Talks are usually on the last Wed of the month, at 1 pm ET.
 
 | Month | Date | Location | Presenter | Topic |
 | --- | --- | --- | --- | --- |
