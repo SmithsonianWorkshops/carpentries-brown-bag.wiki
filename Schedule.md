@@ -6,7 +6,7 @@ If you would like to present an informal talk on a Software or Data Carpentry-re
 
 | Month | Date | Location | Presenter | Topic |
 | --- | --- | --- | --- | --- |
-| May 2022 | 2022-05-25 | Zoom | John Pfeiffer | TBD |
+| May 2022 | 2022-05-25 | Zoom | John Pfeiffer | Standardizing and comparing taxonomic lists using R |
 | Jun 2022 | 2022-06-22 | Zoom | Daniel Koenemann | Morphometrics analysis in R |
 | Jul 2022 | 2022-07-27 | Zoom | TBD | TBD |
 | Aug 2022 | 2022-08-24 | Zoom | TBD | TBD |
