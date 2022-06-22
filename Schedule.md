@@ -6,8 +6,7 @@ If you would like to present an informal talk on a Software or Data Carpentry-re
 
 | Month | Date | Location | Presenter | Topic |
 | --- | --- | --- | --- | --- |
-| Jun 2022 | 2022-06-22 | Zoom | Daniel Koenemann | Morphometrics analysis in R |
-| Jul 2022 | 2022-07-27 | Zoom | TBD | TBD |
+| Jul 2022 | 2022-07-27 | Zoom | open to all | Tidy Tuesday...on a Wednesday |
 | Aug 2022 | 2022-08-24 | Zoom | TBD | TBD |
 | Sep 2022 | 2022-09-28 | Zoom | TBD | TBD |
 | Oct 2022 | 2022-10-26 | Zoom | TBD | TBD |
@@ -51,3 +50,4 @@ Presentation materials are available in the [Carpentries Brown Bag GitHub Reposi
 | Mar 2022 | 2022-03-23 | Zoom | ~~Amanda Devine~~ | ~~Excel: Using tables and formulas for common data wrangling tasks~~ Cancelled :-( |
 | Apr 2022 | 2022-04-27 | Zoom | Mike Trizna | [Building documentation websites with GitHub and Python (or R)](https://github.com/MikeTrizna/docsite-demo) |
 | May 2022 | 2022-05-25 | Zoom | John Pfeiffer | Standardizing and comparing taxonomic lists using R |
+| Jun 2022 | 2022-06-22 | Zoom | Daniel Koenemann | Morphometrics analysis in R |
