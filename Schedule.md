@@ -7,7 +7,7 @@ If you would like to present an informal talk on a Software or Data Carpentry-re
 | Month | Date | Location | Presenter | Topic |
 | --- | --- | --- | --- | --- |
 | Jul 2022 | 2022-07-27 | Zoom | open to all | Tidy Tuesday...on a Wednesday |
-| Aug 2022 | 2022-08-24 | Zoom | TBD | TBD |
+| Aug 2022 | 2022-08-24 | Zoom | - | CANCELED: Meeting Lite August |
 | Sep 2022 | 2022-09-28 | Zoom | TBD | TBD |
 | Oct 2022 | 2022-10-26 | Zoom | TBD | TBD |
 | Nov 2022 | 2022-11-16\* | Zoom | TBD | TBD |
