@@ -10,7 +10,7 @@ If you would like to present an informal talk on a Software or Data Carpentry-re
 | Aug 2022 | 2022-08-24 | Zoom | - | CANCELED: Meeting Lite August |
 | Sep 2022 | 2022-09-28 | Zoom | TBD | We recommend attending this Smithsonian webinar on [Visualizing Data for Insights](https://sinet.sharepoint.com/sites/DPO/SitePages/Digital-Foundations-Series.aspx), note time is 10 am ET |
 | Oct 2022 | 2022-10-26 | Zoom | Michael O'Mahoney | Parallelizing GET Requests in R |
-| Nov 2022 | 2022-11-16\* | Zoom | Crystal Sanchez | TBD |
+| Nov 2022 | 2022-11-16\* | Zoom | Crystal Sanchez | Analyzing, aggregating, and cleaning up video format information gathered over 10 years in the Smithsonian Digital Asset Management System [DAMS](https://www.si.edu/dams) |
 | Dec 2022 | 2022-12-14\* | Zoom | TBD | TBD |
 
 \* = Brown Bag is occurring on an alternate Wednesday of the month.
