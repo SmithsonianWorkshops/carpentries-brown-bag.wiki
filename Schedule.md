@@ -8,9 +8,9 @@ If you would like to present an informal talk on a Software or Data Carpentry-re
 | --- | --- | --- | --- | --- |
 | Jul 2022 | 2022-07-27 | Zoom | open to all | Tidy Tuesday...on a Wednesday |
 | Aug 2022 | 2022-08-24 | Zoom | - | CANCELED: Meeting Lite August |
-| Sep 2022 | 2022-09-28 | Zoom | TBD | TBD |
-| Oct 2022 | 2022-10-26 | Zoom | TBD | TBD |
-| Nov 2022 | 2022-11-16\* | Zoom | TBD | TBD |
+| Sep 2022 | 2022-09-28 | Zoom | TBD | We recommend attending this Smithsonian webinar on [Visualizing Data for Insights](https://sinet.sharepoint.com/sites/DPO/SitePages/Digital-Foundations-Series.aspx), note time is 10 am ET |
+| Oct 2022 | 2022-10-26 | Zoom | Michael O'Mahoney | Parallelizing GET Requests in R |
+| Nov 2022 | 2022-11-16\* | Zoom | Crystal Sanchez | TBD |
 | Dec 2022 | 2022-12-14\* | Zoom | TBD | TBD |
 
 \* = Brown Bag is occurring on an alternate Wednesday of the month.
