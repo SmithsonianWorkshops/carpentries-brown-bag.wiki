@@ -6,7 +6,7 @@ If you would like to present an informal talk on a Software or Data Carpentry-re
 
 | Month | Date | Location | Presenter | Topic |
 | --- | --- | --- | --- | --- |
-| Jan 2022 | 2023-01-25 | Zoom | N/A | OpenRefine chat- Features you've discovered? Questions you have?  |
+| Jan 2023 | 2023-01-25 | Zoom | N/A | OpenRefine chat- Features you've discovered? Questions you have?  |
  
 ## Previous Brown Bags
 
