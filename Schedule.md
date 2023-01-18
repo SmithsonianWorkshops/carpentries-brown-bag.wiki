@@ -7,10 +7,10 @@ If you would like to present an informal talk on a Software or Data Carpentry-re
 | Month | Date | Location | Presenter | Topic |
 | --- | --- | --- | --- | --- |
 | Jan 2023 | 2023-01-25 | Zoom | N/A | OpenRefine chat- Features you've discovered? Questions you have?  |
-| Jan 2023 | 2023-02-22 | Zoom | N/A | TBD  |
-| Jan 2023 | 2023-03-29 | Zoom | N/A | TBD  |
-| Jan 2023 | 2023-04-27 | Zoom | N/A | TBD  |
-| Jan 2023 | 2023-05-31 | Zoom | N/A | TBD  |
+| Feb 2023 | 2023-02-22 | Zoom | N/A | TBD  |
+| Mar 2023 | 2023-03-29 | Zoom | N/A | TBD  |
+| Apr 2023 | 2023-04-27 | Zoom | N/A | TBD  |
+| May 2023 | 2023-05-31 | Zoom | N/A | TBD  |
  
 ## Previous Carpentries Community Chat
 
