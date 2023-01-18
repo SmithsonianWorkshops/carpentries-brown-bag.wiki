@@ -1,14 +1,18 @@
 To edit this page, please sign in to your GitHub account.
 
-## Upcoming Brown Bag Talks
+## Upcoming Carpentries Community Chats
 
 If you would like to present an informal talk on a Software or Data Carpentry-related topic, please add your name and your topic. Slides or documentation are recommended so folks can go back and reference your materials! Talks are usually on the last Wed of the month, at 1 pm ET.
 
 | Month | Date | Location | Presenter | Topic |
 | --- | --- | --- | --- | --- |
 | Jan 2023 | 2023-01-25 | Zoom | N/A | OpenRefine chat- Features you've discovered? Questions you have?  |
+| Jan 2023 | 2023-02-22 | Zoom | N/A | TBD  |
+| Jan 2023 | 2023-03-29 | Zoom | N/A | TBD  |
+| Jan 2023 | 2023-04-27 | Zoom | N/A | TBD  |
+| Jan 2023 | 2023-05-31 | Zoom | N/A | TBD  |
  
-## Previous Brown Bags
+## Previous Carpentries Community Chat
 
 Presentation materials are available in the [Carpentries Brown Bag GitHub Repository](https://github.com/SmithsonianWorkshops/carpentries-brown-bag).
 
