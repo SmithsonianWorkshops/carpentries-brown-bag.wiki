@@ -2,15 +2,17 @@ To edit this page, please sign in to your GitHub account.
 
 ## Upcoming Carpentries Community Chats
 
-If you would like to present an informal talk on a Software or Data Carpentry-related topic, please add your name and your topic. Slides or documentation are recommended so folks can go back and reference your materials! Talks are usually on the last Wed of the month, at 1 pm ET.
+If you would like to present an informal talk on a Software or Data Carpentry-related topic, please add your name and your topic. Slides or documentation are recommended so folks can go back and reference your materials! Talks are usually on the last Wed of the month, at 1 pm ET, 45 min long. Presentations should aim for a maximum of 30 min to leave time for questions.
 
 | Month | Date | Location | Presenter | Topic |
 | --- | --- | --- | --- | --- |
-| Jan 2023 | 2023-01-25 | Zoom | N/A | OpenRefine chat- Features you've discovered? Questions you have?  |
-| Feb 2023 | 2023-02-22 | Zoom | N/A | TBD  |
-| Mar 2023 | 2023-03-29 | Zoom | N/A | TBD  |
-| Apr 2023 | 2023-04-27 | Zoom | N/A | TBD  |
-| May 2023 | 2023-05-31 | Zoom | N/A | TBD  |
+
+| Mar 2023 | 2023-03-29 | Zoom | Paula Pappalardo | Hands-on tutorial on how to combine multiple plots in R  |
+| Apr 2023 | 2023-04-26 | Zoom | Michael O'Mahoney | How to add taxonomy to BLAST results on hydra  |
+| May 2023 | 2023-05-31 | Zoom | Mike Trizna | Is your data too big for pandas or dplyr? Using Polars or DuckDB to work with huge tabular data in Python and R  |
+| Jun 2023 | 2023-06-28 | Zoom | N/A | TBD  |
+| Jul 2023 | 2023-07-26 | Zoom | N/A | TBD  |
+| Aug 2023 | 2023-08-30 | Zoom | N/A | NO MEETING: Meeting Lite August  |
  
 ## Previous Carpentries Community Chat
 
@@ -54,3 +56,5 @@ Presentation materials are available in the [Carpentries Brown Bag GitHub Reposi
 | Oct 2022 | 2022-10-26 | Zoom | Michael O'Mahoney | Parallelizing GET Requests in R |
 | Nov 2022 | 2022-11-16\* | Zoom | Crystal Sanchez | Analyzing, aggregating, and cleaning up video format information gathered over 10 years in the Smithsonian Digital Asset Management System [DAMS](https://www.si.edu/dams) |
 | Dec 2022 | 2022-12-14\* | Zoom | Adam Gray | Using OpenRefine to join disparate sets of collections data |
+| Jan 2023 | 2023-01-25 | Zoom | N/A | OpenRefine chat- Features you've discovered? Questions you have?  |
+| Feb 2023 | 2023-02-22 | Zoom | N/A | BREAK |
