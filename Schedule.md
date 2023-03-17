@@ -6,7 +6,6 @@ If you would like to present an informal talk on a Software or Data Carpentry-re
 
 | Month | Date | Location | Presenter | Topic |
 | --- | --- | --- | --- | --- |
-
 | Mar 2023 | 2023-03-29 | Zoom | Paula Pappalardo | Hands-on tutorial on how to combine multiple plots in R  |
 | Apr 2023 | 2023-04-26 | Zoom | Michael O'Mahoney | How to add taxonomy to BLAST results on hydra  |
 | May 2023 | 2023-05-31 | Zoom | Mike Trizna | Is your data too big for pandas or dplyr? Using Polars or DuckDB to work with huge tabular data in Python and R  |
