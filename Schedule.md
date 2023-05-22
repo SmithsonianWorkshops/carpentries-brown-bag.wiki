@@ -8,7 +8,7 @@ If you would like to present an informal talk on a Software or Data Carpentry-re
 | --- | --- | --- | --- | --- |
 | Apr 2023 | 2023-04-26 | Zoom | Michael O'Mahoney | Expanding Blast+ Taxonomy Output using Hydra  |
 | May 2023 | 2023-05-31 | Zoom | Mike Trizna | Is your data too big for pandas or dplyr? Using Polars or DuckDB to work with huge tabular data in Python and R  |
-| Jun 2023 | 2023-06-28 | Zoom | N/A | TBD  |
+| Jun 2023 | 2023-06-28 | Zoom | Matt Kweskin | In-person meeting at the Mall - specific location TBD  |
 | Jul 2023 | 2023-07-26 | Zoom | N/A | TBD  |
 | Aug 2023 | 2023-08-30 | Zoom | N/A | NO MEETING: Meeting Lite August  |
  
