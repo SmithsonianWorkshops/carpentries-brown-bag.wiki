@@ -11,6 +11,9 @@ If you would like to present an informal talk on a Software or Data Carpentry-re
 | Jun 2023 | 2023-06-28 | Zoom | Matt Kweskin | In-person meeting at the Mall - specific location TBD  |
 | Jul 2023 | 2023-07-26 | Zoom | N/A | TBD  |
 | Aug 2023 | 2023-08-30 | Zoom | N/A | NO MEETING: Meeting Lite August  |
+| Sep 2023 | 2023-09-27 | Zoom | N/A | TBD  |
+| Oct 2023 | 2023-10-25 | Zoom | N/A | TBD  |
+| Nov 2023 | 2023-11-29 | Zoom | N/A | TBD  |
  
 ## Previous Carpentries Community Chat
 
