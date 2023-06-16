@@ -6,7 +6,6 @@ If you would like to present an informal talk on a Software or Data Carpentry-re
 
 | Month | Date | Location | Presenter | Topic |
 | --- | --- | --- | --- | --- |
-
 | Jun 2023 | 2023-06-28 | Zoom | Jennifer Spillane | IDSC Genomics Seminar Series: Computational approaches to investigate gene family dynamics and genome contamination in marine invertebrates  |
 | Jul 2023 | 2023-07-26 | Zoom | N/A | TBD  |
 | Aug 2023 | 2023-08-30 | Zoom | N/A | NO MEETING: Meeting Lite August  |
