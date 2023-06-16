@@ -6,9 +6,8 @@ If you would like to present an informal talk on a Software or Data Carpentry-re
 
 | Month | Date | Location | Presenter | Topic |
 | --- | --- | --- | --- | --- |
-| Apr 2023 | 2023-04-26 | Zoom | Michael O'Mahoney | Expanding Blast+ Taxonomy Output using Hydra  |
-| May 2023 | 2023-05-31 | Zoom | Mike Trizna | Is your data too big for pandas or dplyr? Using Polars or DuckDB to work with huge tabular data in Python and R  |
-| Jun 2023 | 2023-06-28 | Zoom | Matt Kweskin | In-person meeting at the Mall - specific location TBD  |
+
+| Jun 2023 | 2023-06-28 | Zoom | Jennifer Spillane | IDSC Genomics Seminar Series: Computational approaches to investigate gene family dynamics and genome contamination in marine invertebrates  |
 | Jul 2023 | 2023-07-26 | Zoom | N/A | TBD  |
 | Aug 2023 | 2023-08-30 | Zoom | N/A | NO MEETING: Meeting Lite August  |
 | Sep 2023 | 2023-09-27 | Zoom | N/A | TBD  |
@@ -60,3 +59,5 @@ Presentation materials are available in the [Carpentries Brown Bag GitHub Reposi
 | Jan 2023 | 2023-01-25 | Zoom | N/A | OpenRefine chat- Features you've discovered? Questions you have?  |
 | Feb 2023 | 2023-02-22 | Zoom | N/A | BREAK |
 | Mar 2023 | 2023-03-29 | Zoom | Paula Pappalardo | Hands-on tutorial on how to combine multiple plots in R  |
+| Apr 2023 | 2023-04-26 | Zoom | Michael O'Mahoney | Expanding Blast+ Taxonomy Output using Hydra  |
+| May 2023 | 2023-05-31 | Zoom | Mike Trizna | Is your data too big for pandas or dplyr? Using Polars or DuckDB to work with huge tabular data in Python and R  |
