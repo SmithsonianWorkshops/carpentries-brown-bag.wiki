@@ -7,7 +7,7 @@ If you would like to present an informal talk on a Software or Data Carpentry-re
 | Month | Date | Location | Presenter | Topic |
 | --- | --- | --- | --- | --- |
 | Sep 2023 | 2023-09-27 | Zoom | N/A | CANCELED |
-| Oct 2023 | 2023-10-25 | Zoom | Open to all | Show and Tell: share your favorite visualizations |
+| Oct 2023 | 2023-10-25 | Zoom | N/A | CANCELED |
 | Nov 2023 | 2023-11-29 | Zoom | N/A | TBD  |
  
 ## Previous Carpentries Community Chat
